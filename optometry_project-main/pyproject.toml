@@ -1,0 +1,33 @@
+[project]
+name = "gabor-therapy-app"
+version = "0.1.0"
+description = "Phase 1 on-screen Gabor patch diagnostic and therapy app"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    # Avoid ancient SciPy source builds on Windows. PsychoPy's metadata allows
+    # very old SciPy, but SciPy 1.6.1 has no CPython 3.11 Windows wheel and
+    # tries to compile BLAS/LAPACK/Fortran from source.
+    "scipy>=1.11,<1.15",
+    "psychopy>=2024.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+gabor-app = "gabor_app.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["python/gabor_app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["python"]

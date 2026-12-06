@@ -1,0 +1,30 @@
+{
+  "module": "diagnostic",
+  "protocol_name": "Phase 1 Diagnostic Staircase",
+  "calibration": {
+    "device_name": "UncalibratedDisplay",
+    "screen_width_cm": 31,
+    "viewing_distance_cm": 60,
+    "resolution_width_px": 1920,
+    "resolution_height_px": 1080,
+    "fullscreen": true
+  },
+  "stimulus": {
+    "size_deg": 5,
+    "spatial_frequencies_cpd": [1, 4, 8],
+    "contrast_levels": [1, 0.5, 0.25, 0.12, 0.06, 0.03, 0.01],
+    "flicker_frequency_hz": 8,
+    "duration_s": 0.35,
+    "eccentricity_deg": 6,
+    "background_color": [0, 0, 0],
+    "full_screen": true,
+    "response_keys": ["left", "right", "up", "down", "escape"]
+  },
+  "staircase": {
+    "rule": "2-down-1-up",
+    "start_contrast_index": 1,
+    "min_reversals": 6,
+    "max_trials": 48
+  },
+  "practice_trials": 4
+}

@@ -1,0 +1,17 @@
+.venv/
+.uv-cache/
+.uv-python/
+node_modules/
+dist/
+build/
+out/
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/
+exports/
+logs/
+*.sqlite
+*.sqlite3
+*.db

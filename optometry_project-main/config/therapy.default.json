@@ -1,0 +1,28 @@
+{
+  "module": "therapy",
+  "protocol_name": "Phase 1 Supervised Therapy",
+  "calibration": {
+    "device_name": "UncalibratedDisplay",
+    "screen_width_cm": 31,
+    "viewing_distance_cm": 60,
+    "resolution_width_px": 1920,
+    "resolution_height_px": 1080,
+    "fullscreen": true
+  },
+  "stimulus": {
+    "size_deg": 5,
+    "spatial_frequencies_cpd": [1, 4, 8],
+    "contrast_levels": [0.5, 0.25, 0.12],
+    "flicker_frequency_hz": 6,
+    "duration_s": 0.5,
+    "eccentricity_deg": 5,
+    "background_color": [0, 0, 0],
+    "full_screen": true,
+    "response_keys": ["left", "right", "up", "down", "space", "escape"]
+  },
+  "blocks": [
+    { "name": "static-orientation", "trials": 12, "dynamic": false },
+    { "name": "dynamic-flicker", "trials": 12, "dynamic": true },
+    { "name": "near-threshold-adaptive", "trials": 16, "dynamic": true }
+  ]
+}
